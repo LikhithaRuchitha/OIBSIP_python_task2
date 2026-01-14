@@ -41,20 +41,8 @@ BMI = Weight (kg) / Height (m)²
 2. Install required library:
 
 pip install matplotlib
-
-3. Run the application:
-
-
+3. Run the application
 python bmi.py
-
-## Project Structure
-
-
-OIBSIP_python_task2/
-│
-├── bmi.py
-├── bmi_data.db
-└── README.md
 
 ## Output
 - Displays BMI value and health category
